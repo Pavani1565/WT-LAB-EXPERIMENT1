@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lendi Institute – Department of CSE</title>
+</head>
+<body>
+  <header>
+    <h1>Lendi Institute – Department of CSE</h1>
+    <nav>
+      <a href="#about">About</a> |
+      <a href="#courses">Courses &amp; Departments</a> |
+      <a href="#timetable">Timetable</a> |
+      <a href="#contact">Contact &amp; Enquiry</a>
+    </nav>
+    <hr>
+  </header>
+
+  <section id="about">
+    <h2>About Our College</h2>
+    <p>
+      Welcome to <b>Lendi Institute of Engineering and Technology</b>, an institution dedicated to <i>excellence in engineering and science</i>. Established in the 20<sup>th</sup> century, we are proud to be an <mark>AICTE-approved autonomous campus</mark>.
+    </p>
+    <p>
+      Our campus promotes eco-friendly initiatives to keep CO<sub>2</sub> emissions low while fostering innovation in 1<sup>st</sup>-year to final-year students.
+    </p>
+    <a href="D:\wtlab\lendi.png" target="_blank">
+      <img src="lendi.png" alt="College Campus">
+    </a>
+    <p>
+      Visit our official college portal: <a href="https://lendi.edu.in" target="_blank">Lendi Institute of Engineering and Technology</a> <br>
+      <a href="https://www.w3schools.com/" target="_blank">W3Schools</a>
+    </p>
+    <hr>
+  </section>
+
+  <section id="courses">
+    <h2>Academics &amp; Departments</h2>
+    <h3>Admission Steps</h3>
+    <ol>
+      <li>Fill out the online application form</li>
+      <li>Upload required academic certificates</li>
+      <li>Attend counseling and seat allotment</li>
+      <li>Pay the admission fee to confirm your seat</li>
+    </ol>
+
+    <h3>Campus Facilities</h3>
+    <ul>
+      <li>Central Digital Library</li>
+      <li>High-Speed Wi-Fi Campus</li>
+      <li>Computer &amp; Robotics Labs</li>
+      <li>
+        Database Lab
+        <ul>
+          <li>MySQL</li>
+          <li>MongoDB</li>
+        </ul>
+      </li>
+      <li>Indoor and Outdoor Sports Complex</li>
+    </ul>
+
+    <h3>Departments</h3>
+    <dl>
+      <dt><b>CSE</b></dt>
+      <dd>Computer Science and Engineering – Focuses on software, AI, and web technologies.</dd>
+      <dt><b>ECE</b></dt>
+      <dd>Electronics and Communication Engineering – Focuses on VLSI, embedded systems, and networks.</dd>
+      <dt><b>MECH</b></dt>
+      <dd>Mechanical Engineering – Focuses on thermodynamics, manufacturing, and robotics.</dd>
+    </dl>
+    <hr>
+  </section>
+
+  <section id="timetable">
+    <h2>Weekly Lab Timetable</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+      <caption><b>B.Tech II Year - Web Technologies Lab Schedule</b></caption>
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>09:30 - 11:30 AM</th>
+          <th>11:30 - 12:30 PM</th>
+          <th>12:30 - 01:30 PM</th>
+          <th>01:30 - 03:30 PM</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th>Monday</th>
+          <td>WT Lab (Batch A)</td>
+          <td>DBMS</td>
+          <td rowspan="4" align="center"><b>L<br>U<br>N<br>C<br>H</b></td>
+          <td>Operating Systems</td>
+        </tr>
+        <tr>
+          <th>Tuesday</th>
+          <td colspan="2" align="center">Full Stack Development Workshop</td>
+          <td>WT Lab (Batch B)</td>
+        </tr>
+        <tr>
+          <th>Wednesday</th>
+          <td>Computer Networks</td>
+          <td>Java Programming</td>
+          <td rowspan="2" align="center">Project work</td>
+        </tr>
+        <tr>
+          <th>Thursday</th>
+          <td colspan="2" align="center">Seminar and Library</td>
+        </tr>
+      </tbody>
+    </table>
+    <hr>
+  </section>
+
+  <section id="contact">
+    <h2>Student Admission Enquiry Form</h2>
+    <form action="#" method="post">
+      <label for="fullname">Full Name:</label><br>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required><br><br>
+
+      <label for="email">Email Address:</label><br>
+      <input type="email" id="email" name="email" placeholder="student@example.com" required><br><br>
+
+      <label>Gender:</label><br>
+      <input type="radio" id="male" name="gender" value="Male">
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="Female">
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="Other">
+      <label for="other">Other</label><br><br>
+
+      <label for="dept">Preferred Department:</label><br>
+      <select id="dept" name="dept">
+        <option value="cse">Computer Science (CSE)</option>
+        <option value="csse">Computer Science and System Engineering (CSSE)</option>
+        <option value="ece">Electronics (ECE)</option>
+        <option value="mech">Mechanical (MECH)</option>
+        <option value="civil">Civil Engineering</option>
+      </select><br><br>
+
+      <label>Facilities Required:</label><br>
+      <input type="checkbox" id="hostel" name="facility" value="Hostel">
+      <label for="hostel">Hostel</label>
+      <input type="checkbox" id="transport" name="facility" value="Transport">
+      <label for="transport">College Bus</label>
+      <input type="checkbox" id="scholarship" name="facility" value="Scholarship">
+      <label for="scholarship">Scholarship Info</label><br><br>
+
+      <label for="query">Your Message / Query:</label><br>
+      <textarea id="query" name="query" rows="4" cols="40" placeholder="Type your questions here..."></textarea><br><br>
+
+      <input type="submit" value="Submit Enquiry">
+      <input type="reset" value="Reset Form">
+    </form>
+  </section>
+
+  <footer>
+    <hr>
+    <p>&copy; 2026 Lendi Institute of Engineering and Technology. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
